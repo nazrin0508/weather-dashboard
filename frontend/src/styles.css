@@ -1,0 +1,12 @@
+body { font-family: Inter, Arial, Helvetica, sans-serif; background:#f6f8fb; margin:0; padding:20px; }
+.container { max-width:900px; margin:0 auto; background:white; padding:18px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.05); }
+.search-form { display:flex; gap:8px; margin-bottom:12px; }
+.search-form input { flex:1; padding:10px; border-radius:6px; border:1px solid #e6e9ef; }
+.search-form button { padding:10px 12px; border-radius:6px; border:none; background:#2563eb; color:white; cursor:pointer; }
+.card { padding:12px; border:1px solid #eef2ff; border-radius:6px; margin-bottom:12px; }
+.card .big { font-size:32px; font-weight:600; margin:6px 0; }
+.history { margin-top:12px; }
+.history-item { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid #f1f5f9; }
+.muted { color:#6b7280; }
+.error { color:#ef4444; margin-top:6px; }
+.date { color:#6b7280; font-size:12px; }
